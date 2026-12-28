@@ -5,12 +5,7 @@ It offers a clean, responsive UI built with Chakra UI 3, full JWT authentication
 
 This frontend connects seamlessly to the VITANOVA Spring Boot backend and is fully deployed on a VPS using Nginx.
 
-🌍 Live Deployment
-
-The frontend is deployed and running at:
-
-https://vitanovaec.com
-
+This project was previously deployed on a VPS. The live deployment has been discontinued, but the source code remains available for portfolio and reference purposes.
 Served through Nginx with React build files.
 
 🚀 Tech Stack
